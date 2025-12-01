@@ -1,57 +1,22 @@
 [
     {
-        "id": "80077368",
-        "titulo": "Stranger Things",
-        "imagen": "https://occ-0-2287-56.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABZgQJO4ID-DP7bZKQ3ZMoh02IkJK5BRk5gcd_ZWqpe0ZlbD4MSTh2vCu0WHc8EsTD3QprNNlu8LMaSqJYOV9dp35rGB79UjIGZe3778MDUF8WJQNEd6bZiX6w6-nCUjYKTftYfmI5-xyVek0GUaoYVW0Qz5VaPi9x0M.webp?r=20e",
-        "url": "https://www.netflix.com/watch/80057281"
+        "id": "81615214",
+        "titulo": "Mr. Mercedes",
+        "imagen": "https://occ-0-2287-56.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABVtNI1Ip8GdPXGD1rmz6WDJ-C0yEOyHhwsb960irESNWeX4bgxXdv5djIrtv0bcXRsIq_sFu7sdd0zW-ihpO332TiREz1aj3VKzB9okCsdlIA6z0TWvJH8FPIih5I-Twk61rMFaQ07uBVVLc7XfAYq_ltuqVIY1w70y3Og-0NSXc7kc.webp?r=798"
     },
     {
-        "id": "80192300",
-        "titulo": "La Casa de Papel",
-        "imagen": "https://occ-0-2287-56.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABTcJR77ih5eYvYMnAlyW-jqKkvPxkNoxLZCF7eZ67Vj5G4qF0Qbk-8Y3dbfoiaha6fGzvmHzFJNxAb0wG9_VLdZgRi2n535Rh6PZ.jpg?r=587"
+        "id": "80113577",
+        "titulo": "Fauda",
+        "imagen": "https://occ-0-2287-56.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABYsBnQpIdk5B4qEMwvXeVOIIbAI0Jt2CZ-BLrkF3gKzNPHsOPs0da-uR8AiAb2PH491mbOQb4G-X7Elnm2_2gx6VPCHhdC-IQxE.jpg?r=e79"
     },
     {
-        "id": "80077368",
-        "titulo": "Stranger Things",
-        "imagen": "https://occ-0-2287-56.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABZgQJO4ID-DP7bZKQ3ZMoh02IkJK5BRk5gcd_ZWqpe0ZlbD4MSTh2vCu0WHc8EsTD3QprNNlu8LMaSqJYOV9dp35rGB79UjIGZe3778MDUF8WJQNEd6bZiX6w6-nCUjYKTftYfmI5-xyVek0GUaoYVW0Qz5VaPi9x0M.webp?r=20e",
-        "url": "https://www.netflix.com/watch/80057281"
+        "id": "81912609",
+        "titulo": "El Cuco de Cristal",
+        "imagen": "https://occ-0-2287-56.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABd7OrkcWcQmnWeqMUH-YaHaMgyt2hDri-cS_boAfex_w2C3NtVjn63YHbLuf2cW7aXrRkEiriObwu-FRtmJJnfES-lzATlBpoaCLGbPr7HJ8ipy8au4S2LYh9FDs1dxhXw5ZMQ6kNl41oMtPA3ZgEyUsB_mTYk11EbSB7KQXW6OwSC4DvUEYkXtkDrETF8-h2kwz4x_KSQ3Sknm9v0F4GIv27wsb_AYrsiyqOhMf.jpg?r=4cc"
     },
     {
-        "id": "80192300",
-        "titulo": "La Casa de Papel",
-        "imagen": "https://occ-0-2287-56.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABTcJR77ih5eYvYMnAlyW-jqKkvPxkNoxLZCF7eZ67Vj5G4qF0Qbk-8Y3dbfoiaha6fGzvmHzFJNxAb0wG9_VLdZgRi2n535Rh6PZ.jpg?r=587"
-    },
-    {
-        "id": "80077368",
-        "titulo": "Stranger Things",
-        "imagen": "https://occ-0-2287-56.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABZgQJO4ID-DP7bZKQ3ZMoh02IkJK5BRk5gcd_ZWqpe0ZlbD4MSTh2vCu0WHc8EsTD3QprNNlu8LMaSqJYOV9dp35rGB79UjIGZe3778MDUF8WJQNEd6bZiX6w6-nCUjYKTftYfmI5-xyVek0GUaoYVW0Qz5VaPi9x0M.webp?r=20e",
-        "url": "https://www.netflix.com/watch/80057281"
-    },
-    {
-        "id": "80192300",
-        "titulo": "La Casa de Papel",
-        "imagen": "https://occ-0-2287-56.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABTcJR77ih5eYvYMnAlyW-jqKkvPxkNoxLZCF7eZ67Vj5G4qF0Qbk-8Y3dbfoiaha6fGzvmHzFJNxAb0wG9_VLdZgRi2n535Rh6PZ.jpg?r=587"
-    },
-    {
-        "id": "80077368",
-        "titulo": "Stranger Things",
-        "imagen": "https://occ-0-2287-56.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABZgQJO4ID-DP7bZKQ3ZMoh02IkJK5BRk5gcd_ZWqpe0ZlbD4MSTh2vCu0WHc8EsTD3QprNNlu8LMaSqJYOV9dp35rGB79UjIGZe3778MDUF8WJQNEd6bZiX6w6-nCUjYKTftYfmI5-xyVek0GUaoYVW0Qz5VaPi9x0M.webp?r=20e",
-        "url": "https://www.netflix.com/watch/80057281"
-    },
-    {
-        "id": "80192300",
-        "titulo": "La Casa de Papel",
-        "imagen": "https://occ-0-2287-56.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABTcJR77ih5eYvYMnAlyW-jqKkvPxkNoxLZCF7eZ67Vj5G4qF0Qbk-8Y3dbfoiaha6fGzvmHzFJNxAb0wG9_VLdZgRi2n535Rh6PZ.jpg?r=587"
-    },
-    {
-        "id": "80077368",
-        "titulo": "Stranger Things",
-        "imagen": "https://occ-0-2287-56.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABZgQJO4ID-DP7bZKQ3ZMoh02IkJK5BRk5gcd_ZWqpe0ZlbD4MSTh2vCu0WHc8EsTD3QprNNlu8LMaSqJYOV9dp35rGB79UjIGZe3778MDUF8WJQNEd6bZiX6w6-nCUjYKTftYfmI5-xyVek0GUaoYVW0Qz5VaPi9x0M.webp?r=20e",
-        "url": "https://www.netflix.com/watch/80057281"
-    },
-    {
-        "id": "80192300",
-        "titulo": "La Casa de Papel",
-        "imagen": "https://occ-0-2287-56.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABTcJR77ih5eYvYMnAlyW-jqKkvPxkNoxLZCF7eZ67Vj5G4qF0Qbk-8Y3dbfoiaha6fGzvmHzFJNxAb0wG9_VLdZgRi2n535Rh6PZ.jpg?r=587"
+        "id": "81277891",
+        "titulo": "Capitani",
+        "imagen": "https://occ-0-2287-56.1.nflxso.net/dnm/api/v6/Qs00mKCpRvrkl3HZAN5KwEL1kpE/AAAABV2eIgeFkRNTKLASu9mSW-4_4H-J1zjAaUazVd8Os3qENXRYXeuraOWXTrmkqsZ7QJew6r805D0VVNwSIKQRT9VCpE4GlA9hIOc.jpg?r=4ee"
     }
 ]
